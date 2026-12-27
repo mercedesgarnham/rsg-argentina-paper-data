@@ -1,5 +1,5 @@
 Fig 4. Year-round activities 2022–2026.
-"One row per activity. Sources: SAJIB reports, workshop recaps (2024; May–August 2025), attendance sheet (Drug discovery 2025), BioDev hub report 2025, Malbrán course list, ISCB renewal applications, SEH2Bioinfo website. Blank = not recorded."
+"One row per activity. Sources: SAJIB reports, workshop recaps (2024; May–August 2025), attendance sheet (Drug discovery 2025), BioDev hub report 2025, Malbrán course list, ISCB renewal applications, networking committee notes and flyers (2025), RSG-Argentina website, SEH2Bioinfo website. Blank = not recorded."
 activity,detail,date,modality,registrants,attendees
 SAJIB,"7SAJIB, Tucumán",2022-10-05,Hybrid,,102
 SAJIB,"8SAJIB, San Martín",2023-08-02,Hybrid,,90
@@ -34,3 +34,6 @@ Online workshop,Drug discovery: from 3D structure to drug,2025-09-29,Online,36,2
 Hackathon,Virtual hackathon before the 10SAJIB,2025-10-06,Online,20
 Genomics bootcamp,"Applied Genomics course (RSG-Argentina teaching days), 14-15 Feb 2024",2024-02-14,In person
 Genomics bootcamp,"Applied Genomics course (RSG-Argentina teaching days), Feb 2026 (day to confirm)",2026-02-03,In person
+Networking meetup,"Bioinfo en la plaza, Parque Centenario, Buenos Aires",2025-05-17,In person
+Networking meetup,Bioinformate: talks and networking in Pergamino and Oro Verde (about 30 participants in total),2025-07-03,In person,,30
+Networking meetup,"Bioinfo en el bar, Rafaela, the night of the 10SAJIB",2025-10-09,In person
