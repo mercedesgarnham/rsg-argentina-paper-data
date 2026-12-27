@@ -37,4 +37,4 @@ Code: MIT License (`LICENSE`). Data and figures: Creative Commons Attribution 4.
 
 ## Citation
 
-Please cite the article (reference to be added on publication) and this repository's Zenodo DOI (to be added).
+Please cite the article (reference to be added on publication) and this repository: https://doi.org/10.5281/zenodo.25671728
