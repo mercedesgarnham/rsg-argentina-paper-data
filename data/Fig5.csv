@@ -1,0 +1,27 @@
+"Fig 5. Growth of the SAJIB and of the volunteer team, 2015–2026."
+"A: attendees per edition (registrants for the virtual 5SAJIB and 6SAJIB; 1SAJIB 'more than 40 students'). B: active volunteers in the organizing team, advisors and honorary members excluded. 2016 and 2018 have no roster and are assumed equal to the previous year; 2023 and 2026 are the members listed as Authorities or Volunteers on the team page of the RSG-Argentina website, from its public GitHub history (github.com/rsg-argentina/rsg-argentina)."
+
+panel,edition_or_year,value,mode_or_source
+A,1SAJIB,40,In person (lower bound)
+A,2SAJIB,62,In person
+A,3SAJIB,52,In person
+A,4SAJIB,46,In person
+A,5SAJIB,374,Virtual (registrants)
+A,6SAJIB,181,Virtual (registrants)
+A,7SAJIB,102,Hybrid
+A,8SAJIB,90,Hybrid
+A,9SAJIB,73,In person
+A,10SAJIB,72,In person
+A,11SAJIB,56,In person
+B,2015,11,ISCB renewal application 2015
+B,2016,11,No roster; assumed equal to 2015
+B,2017,12,ISCB renewal application 2017
+B,2018,12,No roster; assumed equal to 2017
+B,2019,16,ISCB renewal application 2019
+B,2020,13,Committee roster (Nomina) 2020
+B,2021,13,ISCB renewal application 2021
+B,2022,12,ISCB renewal application 2022
+B,2023,19,"Website team page, 28 Aug 2023 (GitHub history)"
+B,2024,28,ISCB renewal application for 2024
+B,2025,55,Volunteer list 2025
+B,2026,44,"Website team page, 28 Oct 2026 (GitHub history)"

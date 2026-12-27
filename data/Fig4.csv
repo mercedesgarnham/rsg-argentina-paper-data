@@ -1,0 +1,36 @@
+Fig 4. Year-round activities 2022–2026.
+"One row per activity. Sources: SAJIB reports, workshop recaps (2024; May–August 2025), attendance sheet (Drug discovery 2025), BioDev hub report 2025, Malbrán course list, ISCB renewal applications, SEH2Bioinfo website. Blank = not recorded."
+activity,detail,date,modality,registrants,attendees
+SAJIB,"7SAJIB, Tucumán",2022-10-05,Hybrid,,102
+SAJIB,"8SAJIB, San Martín",2023-08-02,Hybrid,,90
+SAJIB,"9SAJIB, La Plata",2024-11-05,In person,,73
+SAJIB,"10SAJIB, Rafaela",2025-10-09,In person,,72
+SAJIB,"11SAJIB, Pergamino",2026-10-29,In person,65,56
+Co-organized symposium,SEH2Bioinfo (about 930 participants),2022-06-02,Virtual
+Satellite workshop,"XII CAB2C, Corrientes",2022-11-23,In person
+Networking meetup,"Bioinfo en la plaza, Buenos Aires (15–20 people)",2023-05-14,In person
+Networking meetup,"Bioinfo en el bar, Buenos Aires (15–20 people)",2023-06-09,In person
+Satellite workshop,"XIII CAB2C, Rosario",2023-10-30,In person
+Online workshop,Introduction to Bash,2024-05-30,Online,150,44
+Online workshop,Introduction to Python,2024-06-27,Online,189,86
+Online workshop,Introduction to R,2024-07-29,Online,131,61
+Online workshop,Data visualization in R,2024-08-28,Online,154,81
+Online workshop,Git and GitHub,2024-09-28,Online,70,25
+Online workshop,Web programming,2024-10-30,Online,71,17
+Genomics bootcamp,"Applied Genomics course (RSG-Argentina teaching days), 3-4 Feb 2025",2025-02-03,In person
+Online workshop,Introduction to statistics,2025-05-20,Online,76,54
+Online workshop,Multivariate analysis with Python,2025-05-29,Online,51,23
+Professional skills (BioDev hub),Effective programming practices,2025-05-30,Online,42,17
+Online workshop,Galaxy servers,2025-06-19,Online,31,21
+Professional skills (BioDev hub),Effective presentation skills,2025-06-23,Online,13,6
+Online workshop,SQL for biological databases,2025-07-02,Online,32,18
+In-person course,"Course for ANLIS-Malbrán staff (Bash, Python, R, data visualization)",2025-07-14,In person,,9
+Online workshop,ABC of bioinformatics,2025-07-28,Online,29,21
+Online workshop,Bacterial genomics: E. coli,2025-07-30,Online,36,22
+Professional skills (BioDev hub),Practical introduction to Nextflow,2025-07-31,Online,36,19
+Online workshop,Eukaryotic genome assembly in Galaxy,2025-08-14,Online,46,38
+Online workshop,16S amplicon analysis,2025-08-21,Online,21,9
+Online workshop,Drug discovery: from 3D structure to drug,2025-09-29,Online,36,23
+Hackathon,Virtual hackathon before the 10SAJIB,2025-10-06,Online,20
+Genomics bootcamp,"Applied Genomics course (RSG-Argentina teaching days), 14-15 Feb 2024",2024-02-14,In person
+Genomics bootcamp,"Applied Genomics course (RSG-Argentina teaching days), Feb 2026 (day to confirm)",2026-02-03,In person

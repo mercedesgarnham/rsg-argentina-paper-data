@@ -1,0 +1,16 @@
+"Fig 7. Self-reported gender of talk registrants, 7SAJIB–11SAJIB; and gender of invited speakers, instructors and panelists (reported in the text)."
+Talk-registration forms (aggregate use consented); invited people classified by the organizing committee.
+
+edition,year,talk_registrants,women,men,other_or_not_said,women_pct
+7SAJIB,2022,100,55,42,3,55
+8SAJIB,2023,90,59,28,3,65.6
+9SAJIB,2024,65,38,26,1,58.5
+10SAJIB,2025,70,40,30,0,57.1
+11SAJIB,2026,45,23,22,0,51.1
+
+edition,invited_total,invited_women,women_pct
+7SAJIB,6,2,33.3
+8SAJIB,8,5,62.5
+9SAJIB,7,2,28.6
+10SAJIB,9,3,33.3
+11SAJIB,15,8,53.3

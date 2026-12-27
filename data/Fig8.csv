@@ -1,0 +1,40 @@
+Fig 8. Publications in bioinformatics and computational biology with an Argentine affiliation (all) and publications by RSG-Argentina members anywhere (counted from each member's join year).
+"PubMed search following Armenta-Medina et al. 2022 (doi 10.3390/biology11010131), run 26 Dec 2026 (2026 partial): Argentina[ad] AND (bioinformatic*[tiab] OR ""computational biology""[tiab] OR ""Computational Biology""[mh] OR ""systems biology""[tiab] OR (computational[tiab] AND (genomic*[tiab] OR transcriptom*[tiab] OR proteom*[tiab] OR protein*[tiab] OR DNA[tiab] OR RNA[tiab])) OR core bioinformatics journals) NOT (erratum OR comment OR editorial OR news OR retracted publication). with_rsg_member: same topic query WITHOUT the Argentina filter, AND author is an RSG-Argentina organizing-team member or a volunteer on the ISCB-SC lists of 2024 or 2025, counted from the first year a roster or list includes them; one count per PMID; non-Argentine hits checked by hand and 12 namesake papers plus one corrigendum removed; names not listed here. Because members abroad are included, this column is not a subset of all_publications."
+
+year,all_publications,by_rsg_members
+2005,11,0
+2006,6,0
+2007,24,0
+2008,23,0
+2009,24,0
+2010,24,0
+2011,48,0
+2012,55,0
+2013,61,1
+2014,89,2
+2015,105,7
+2016,133,7
+2017,152,8
+2018,145,2
+2019,140,10
+2020,171,9
+2021,178,7
+2022,161,12
+2023,140,6
+2024,171,9
+2025,144,17
+2026,162,23
+
+"Comparison counts cited in the text (PubMed, run 26 Dec 2026): all PubMed records, records with ""bioinformat*"" in title/abstract worldwide, and all records with an Argentine affiliation."
+year,pubmed_all_world,bioinformat_world,all_argentina
+2015,1258037,5574,5286
+2016,1285479,6115,5756
+2017,1304343,6810,6076
+2018,1351688,8253,6562
+2019,1419007,10281,6701
+2020,1641168,12396,7873
+2021,1787624,14677,8348
+2022,1783724,16187,7621
+2023,1697419,15005,7360
+2024,1740471,15771,7541
+2025,1882726,17659,8122

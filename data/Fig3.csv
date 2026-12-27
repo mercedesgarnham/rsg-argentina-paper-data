@@ -1,0 +1,9 @@
+"Fig 3. Attendees and presented works, 7SAJIB–11SAJIB (2022–2026)."
+Reports of each edition to the ISCB Student Council (signed attendance lists).
+
+edition,year,venue,mode,attendees_signed_lists,student_talks,posters,web_page,abstract_book_or_report
+7SAJIB,2022,"UNT, San Miguel de Tucumán",Hybrid,102,8,24,https://rsg-argentina.netlify.app/talk/7sajib/,https://doi.org/10.5281/zenodo.7266042
+8SAJIB,2023,"UNSAM, San Martín",Hybrid,90,7,21,https://rsg-argentina.netlify.app/talk/8sajib/,https://doi.org/10.5281/zenodo.8225159
+9SAJIB,2024,"UNLP, La Plata",In person,73,6,26,https://rsg-argentina.netlify.app/talk/9sajib/,https://doi.org/10.5281/zenodo.14194637
+10SAJIB,2025,"UNRaf, Rafaela",In person,72,6,34,https://rsg-argentina.netlify.app/talk/10sajib/,https://doi.org/10.5281/zenodo.20089189
+11SAJIB,2026,"UNNOBA, Pergamino",In person,56,6,20,https://rsg-argentina.netlify.app/talk/11sajib/,not available

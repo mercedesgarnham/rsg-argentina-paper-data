@@ -1,0 +1,8 @@
+"Fig 1. Attendees and presented works, 1SAJIB–4SAJIB (2016–2019)."
+RSG-Argentina records; 2SAJIB from the PeerJ report (10.7287/peerj.preprints.3504v2). asistentes_aprox = 1 means a lower bound.
+
+edicion,anio,sede,asistentes,asistentes_aprox,charlas_orales,posters,keynotes,talleres,fuente,web_page,abstract_book_or_report
+1,2016,UBA,40,1,6,25,3,2,Parra et al. 2016 PeerJ Preprints (more than 40 students),not available,https://doi.org/10.7287/peerj.preprints.2494v1
+2,2017,UNSAM,62,0,9,11,2,2,Cravero et al. 2018 PeerJ Preprints (posters: registros internos),not available,https://doi.org/10.7287/peerj.preprints.3504v2
+3,2018,FIL,52,0,9,17,2,2,Registros internos RSG (Historial SAJIB),https://rsg-argentina.netlify.app/talk/3sajib/,not available
+4,2019,UNQ,46,0,9,11,2,2,Registros internos RSG (Historial SAJIB),https://rsg-argentina.netlify.app/talk/4sajib/,not available
